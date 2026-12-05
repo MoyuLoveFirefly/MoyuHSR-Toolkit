@@ -73,6 +73,7 @@ Everything is operated through the in-game menu. **No network access, no telemet
 - In combat the game cursor is handled automatically — no steering conflicts
 
 ### Scene Gameplay
+- **Model scale**: resize your own character model with a slider (0.2x–4.0x, default 1.00x) — shrink or grow for fun
 - **Crowd blast**: pull nearby NPCs into one pile, then "detonate" it and watch them scatter
 - **Train**: NPCs line up and follow behind your character like a train
 - Note: on some maps NPC data isn't loaded yet and nothing happens — that's expected (see FAQ)
