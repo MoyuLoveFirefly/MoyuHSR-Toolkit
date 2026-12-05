@@ -8,7 +8,7 @@
 
 **This tool is 100% FREE! If you paid for it, you got scammed — please report it immediately on [Issues](https://github.com/MoyuLoveFirefly/MoyuHSR-Toolkit/issues) or contact the author**
 
-[![Version](https://img.shields.io/badge/Version-v3.0-blue)](https://github.com/MoyuLoveFirefly/MoyuHSR-Toolkit/releases)
+[![Version](https://img.shields.io/badge/Version-v1.0-blue)](https://github.com/MoyuLoveFirefly/MoyuHSR-Toolkit/releases)
 [![Game](https://img.shields.io/badge/Game-4.7.0%20CN%20only-red)](#-important-cn-server-only)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-informational)](#-installation)
 [![Price](https://img.shields.io/badge/Price-FREE-success)](#-disclaimer)
@@ -38,6 +38,18 @@
 Moyu HSR Toolkit is a ready-to-use enhancement toolkit for Honkai: Star Rail. Double-click the launcher and it injects automatically; press `INSERT` in game to open the floating two-column menu. Core features: **treasure chest ESP / categorized ESP, chest & coordinate teleport, spirit-mode free flight, NPC crowd-blast & train gameplay, local UID display spoofing, game speed control** and more.
 
 Everything is operated through the in-game menu. **No network access, no telemetry, no upload of any kind.**
+
+## 📸 Demo
+
+| In-game panel (press INSERT) | Chest ESP & NPC train |
+|:---:|:---:|
+| ![In-game panel](panel_esp.jpg) | ![Chest ESP & train](chest_train.jpg) |
+
+![Spirit mode aerial view](flight_view.png)
+
+## 🐛 Known Issues
+
+- **Spirit mode**: when holding W to move forward, the view occasionally tilts upward out of nowhere — known bug, will be fixed in a future update. Other features are unaffected; toggling the camera or re-entering spirit mode alleviates it
 
 ## ✨ Features
 
@@ -71,13 +83,16 @@ Everything is operated through the in-game menu. **No network access, no telemet
 - The first change per session needs a full-memory scan (a few seconds); every change afterwards within the same session is instant
 
 ### World / View
-- Global game speed (adjust live with ↑/↓, remembered automatically), freeze enemies
+- **Global speed**: change the game's overall speed — walking, combat and animation pacing all faster or slower
+  - `↑` / `↓` adjust live (hold to repeat), settings are remembered automatically across sessions
+  - Drag the slider in the WORLD panel section, numpad `1` cycles speed presets, numpad `2` reloads `speed.txt`
+- **Freeze enemies**: enemies in the scene stop acting
 - Anti-blur (on by default), hide UI, unlock FPS, FOV adjustment
 
 ## 📥 Installation
 
 1. **Fully close the game** (check the tray too)
-2. Download `Moyu_HSR_v3.zip` from the [Releases](https://github.com/MoyuLoveFirefly/MoyuHSR-Toolkit/releases) page and extract it
+2. Download `Moyu_HSR_v1.zip` from the [Releases](https://github.com/MoyuLoveFirefly/MoyuHSR-Toolkit/releases) page and extract it
 3. Put `HSR工具箱.exe` anywhere (desktop is fine)
 4. Run it → a file dialog appears → pick `StarRail.exe` in your game folder
    (e.g. `D:\miHoYo Launcher\games\Star Rail Game\StarRail.exe`)

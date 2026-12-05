@@ -8,7 +8,7 @@
 
 **本工具完全免费！如果你是花钱买到的，你就是被骗了——请立即到 [Issues](https://github.com/MoyuLoveFirefly/MoyuHSR-Toolkit/issues) 反馈或联系作者**
 
-[![版本](https://img.shields.io/badge/版本-v3.0-blue)](https://github.com/MoyuLoveFirefly/MoyuHSR-Toolkit/releases)
+[![版本](https://img.shields.io/badge/版本-v1.0-blue)](https://github.com/MoyuLoveFirefly/MoyuHSR-Toolkit/releases)
 [![适配](https://img.shields.io/badge/适配-4.7.0%20国服-red)](#-重要仅支持国服必读)
 [![平台](https://img.shields.io/badge/平台-Windows%20x64-informational)](#-安装步骤)
 [![价格](https://img.shields.io/badge/价格-完全免费-success)](#-声明)
@@ -36,6 +36,18 @@
 Moyu HSR Toolkit 是一个开箱即用的星穹铁道增强工具箱：双击启动器自动注入，游戏内按 `INSERT` 呼出双栏悬浮菜单，无需任何配置。核心能力包括 **宝箱透视 / 分类 ESP、宝箱与坐标传送、灵魂模式自由飞行、NPC 聚集引爆与开火车玩法、UID 本地显示修改、全局加速** 等。
 
 所有功能都通过游戏内菜单操作，**不联网、不收集任何数据、不含任何上传逻辑**。
+
+## 📸 演示
+
+| 游戏内面板（INSERT 呼出） | 宝箱透视 & NPC 开火车 |
+|:---:|:---:|
+| ![游戏内面板](panel_esp.jpg) | ![宝箱透视与开火车](chest_train.jpg) |
+
+![灵魂模式高空视角](flight_view.png)
+
+## 🐛 已知问题
+
+- **灵魂模式**：按 W 前进时视角偶尔会莫名其妙向上抬起——已知 bug，后续版本修复；不影响其他功能，遇到时切一下视角/重新进入灵魂模式即可缓解
 
 ## ✨ 功能详解
 
@@ -69,13 +81,16 @@ Moyu HSR Toolkit 是一个开箱即用的星穹铁道增强工具箱：双击启
 - 首次改号需要后台扫描全内存（几秒），同一游戏会话内再改是秒改
 
 ### 世界（WORLD）/ 画面（VIEW）
-- 全局游戏速度（↑/↓ 随时调，自动记忆）、敌人不动
-- 防虚化（默认开启）、隐藏 UI、帧率解锁、FOV 调节
+- **全局加速**：调整游戏整体速度——跑图、战斗、动作节奏整体变快或变慢，刷体力/日常党福音
+  - `↑` / `↓` 随时调整（长按连调），设置自动记忆，下次启动不用重调
+  - 面板 WORLD 组滑条可视化调节，`小键盘 1` 一键切预设速度，`小键盘 2` 重载 `speed.txt` 自定义配置
+- **敌人不动**：场景内敌人停止行动
+- **防虚化**（默认开启）、隐藏 UI、帧率解锁、FOV 调节
 
 ## 📥 安装步骤
 
 1. **完全关闭游戏**（托盘里也不能有）
-2. 从 [Releases](https://github.com/MoyuLoveFirefly/MoyuHSR-Toolkit/releases) 下载 `Moyu_HSR_v3.zip` 并解压
+2. 从 [Releases](https://github.com/MoyuLoveFirefly/MoyuHSR-Toolkit/releases) 下载 `Moyu_HSR_v1.zip` 并解压
 3. 把 `HSR工具箱.exe` 放在任意位置（桌面就行）
 4. 双击运行 → 弹出文件选择框 → 选择游戏目录下的 `StarRail.exe`
    （例如 `D:\miHoYo Launcher\games\Star Rail Game\StarRail.exe`）
